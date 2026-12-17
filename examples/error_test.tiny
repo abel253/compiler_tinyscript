@@ -1,0 +1,4 @@
+# Intentional semantic error example
+let a = 5
+let x=56
+print(a + x)

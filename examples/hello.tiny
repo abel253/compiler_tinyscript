@@ -1,0 +1,30 @@
+# TinyScript program (Group 3 - )
+let greeting = "Welcome to TinyScript!"
+print(greeting)
+
+let x = 10
+let y = 2.5
+let total = x + y * 2
+print(total)
+
+let scores = [80, 90, 75]
+append(scores, 95)
+print("Total length: " + str(len(scores)));
+print(scores[2])
+
+scores[2] = 88
+print("change values index 2: " + str(scores[2]))
+
+if (scores[1] >= 90) {
+    print("Top score is at least 90")
+} else {
+    print("Top score is below 90")
+}
+
+let i = 0
+let sum = 0
+while (i < len(scores)) {
+    sum = sum + scores[i]
+    i = i + 1
+}
+print("total sum value: " + str(sum))

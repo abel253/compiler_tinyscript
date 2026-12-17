@@ -1,0 +1,3 @@
+# Intentional runtime error example (index out of range)
+let nums = [10, 20, 30]
+print(nums[3])

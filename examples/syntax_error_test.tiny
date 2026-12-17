@@ -1,0 +1,5 @@
+# Intentional syntax error example (missing ')' and '{')
+let x = 10
+if (x > 5
+    print(x)
+}
